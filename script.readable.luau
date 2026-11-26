@@ -1,26 +1,3 @@
---[[
-    BBC HUB - loader
-
-    Paste this whole file into your executor and run it.
-
-    There is nothing to install and nothing to configure: the window opens,
-    asks for a key, and closes when the key is accepted. The one thing worth
-    changing is CONFIG.Endpoint, near the bottom of this file. Empty means
-    offline mode - every key of at least 8 characters is accepted. Set it to
-    your own URL and the window posts the key there instead.
-
-    What is in the file:
-
-      1. the 19 UI modules, recovered from the protected script
-      2. the runtime the bytecode used to provide (context, provider, tooltip)
-      3. CONFIG and the entry point
-
-    See output/ui/ for one file per module, and output/ui.lua for the same
-    modules as a library with no entry point.
-
-    19 modules, 9266 lines.
-]]
-
 
 -- The modules were written against hoisted stdlib names. One survives here.
 local table_pack = table.pack
